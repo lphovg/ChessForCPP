@@ -71,4 +71,4 @@ g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic main.cpp -o chess.exe -lkernel32
 `Errors.hpp` — Типы исключений для ошибок ввода, хода, бота и сохранения.
 
 для понимания архитектуры, думаю лучше посмотреть схему:
-mermaid-diagram.png
+![Схема архитектуры](mermaid-diagram.png)
